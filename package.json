@@ -31,7 +31,8 @@
   "scripts": {
     "test": "mdtest",
     "audit:fixture": "node bin/designrail.js audit fixtures/messy",
-    "screenshot": "node scripts/screenshot.js"
+    "screenshot": "node scripts/screenshot.js",
+    "loop": "node scripts/record-loop.mjs"
   },
   "engines": {
     "node": ">=20"
